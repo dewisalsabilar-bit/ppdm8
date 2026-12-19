@@ -1,0 +1,381 @@
+{
+ "users": [
+  {
+   "id": "03e4c738-6880-4289-87ef-218f533f520c",
+   "role": "student",
+   "name": "Dewi Salsabila Ramadhani",
+   "nim": "3002845822",
+   "major": "Computer Science",
+   "email": "dewi.ramadhani@binus.ac.id"
+  },
+  {
+   "id": "91e6fac3-9aae-4eea-8152-8dc1f8e89896",
+   "role": "lecturer",
+   "name": "Sri Mulyadi",
+   "nidn": "1234567890"
+  },
+  {
+   "id": "21fc9735-9bdc-44da-a9fe-4f248570a429",
+   "role": "student",
+   "name": "Dewi Salsabila Ramadhani",
+   "nim": "3002845822",
+   "major": "Computer Science",
+   "email": "dewi.ramadhani@binus.ac.id"
+  },
+  {
+   "id": "f2ed2469-670a-406e-ac1e-68cee81f344d",
+   "role": "student",
+   "name": "Dewi Salsabila Ramadhani",
+   "nim": "3002845822",
+   "major": "Computer Science",
+   "email": "dewi.ramadhani@binus.ac.id"
+  },
+  {
+   "id": "4c20ae4b-15f9-4edb-aee4-dad690ed1b1c",
+   "role": "student",
+   "name": "Maria Jessica Ramli",
+   "nim": "3002773022",
+   "major": "Computer Science",
+   "email": "maria.ramli@binus.ac.id"
+  },
+  {
+   "id": "faf285b2-70a7-4b16-9206-8eaabf93b802",
+   "role": "student",
+   "name": "Dewi Salsabila Ramadhani",
+   "nim": "3002845822",
+   "major": "Computer Science",
+   "email": "dewi.ramadhani@binus.ac.id"
+  },
+  {
+   "id": "60433870-b9ec-431d-9ed3-54b17cf33cde",
+   "role": "student",
+   "name": "Dewi Salsabila Ramadhani",
+   "nim": "3002845822",
+   "major": "Computer Science",
+   "email": "dewi.ramadhani@binus.ac.id",
+   "password": "da1885ec1340b7c0a27243f5f3b67761:1ea358f108fad0614c539d2514f6c02c80c528410554f7ed1c6bddea6da2bf4d"
+  },
+  {
+   "id": "220aa843-7783-4c30-9b3b-728ef153dea4",
+   "role": "student",
+   "name": "Dewi Salsabila Ramadhani",
+   "nim": "3002845822",
+   "major": "Computer Science",
+   "email": "dewi.ramadhani@binus.ac.id",
+   "password": "d3cfa0c924d5084b6af94e52ab24afa0:c7254775518da6a6361bd4e2b395b14539c75a0a18a0ca27706f3edf08433175"
+  },
+  {
+   "id": "fb2c011f-5c6d-40af-b7c5-89a567721498",
+   "role": "student",
+   "name": "jnsslja",
+   "nim": "1234567891",
+   "major": "skjbsbbak",
+   "email": "nama@binus.ac.id",
+   "password": "2d54925c8ee2c5c58ce468e22300913b:3b2d0f99715e30ef759672d0e6d1e1d56d70f4be9f8c21f1871326703890d826"
+  },
+  {
+   "id": "894ce799-704f-41a3-9bd0-157d0935e4c9",
+   "role": "student",
+   "name": "Dewi Salsabila Ramadhani",
+   "nim": "3002845822",
+   "major": "Computer Science",
+   "email": "dewi.ramadhani@binus.ac.id",
+   "password": "1553fd90c086876df3577cba72caeecc:3ccc42b8e144db92c012039b4802b0c20fe28716ce0e914beb29bdf5fbee809f"
+  },
+  {
+   "id": "4ed983bd-8b1e-41af-bc18-480148b3d4d4",
+   "role": "student",
+   "name": "Eden El Khwarizm",
+   "nim": "3002845822",
+   "major": "Computer Science",
+   "email": "eden.elkhwarizm@binus.ac.id",
+   "password": "be80cf1b33b99e741274b25e8233e574:b65d1251d434af8485a93b633a8808fbaeddfd2deebed703cbd349ff0189f4ca"
+  },
+  {
+   "id": "19bb45d0-6535-4965-ba56-ce93f0c1b380",
+   "role": "student",
+   "name": "Eden El Khwarizm",
+   "nim": "3002845822",
+   "major": "Computer Science",
+   "email": "eden.elkhwarizm@binus.ac.id",
+   "password": "e4eb405e76cef382de6bc1c9cc465758:9a9439345bb371861d89b5df5bfd7bfea70d1a1fbd4f1087753deb68bcc342f3"
+  },
+  {
+   "id": "1b963f92-50f4-4d8e-ab00-13093ed1eaa7",
+   "role": "student",
+   "name": "Dewi Salsabila Ramadhani",
+   "nim": "3002845822",
+   "major": "Computer Science",
+   "email": "dewi.ramadhani@binus.ac.id",
+   "password": "2f9c161b22f89d39fbfcd791e8cb00b7:392e293da6aca05754a6eaced8ee50df0ef9084054dd8efa0eb7f3650ca70fd7"
+  }
+ ],
+ "bookings": [
+  {
+   "id": "9349702e-37e8-43cd-a414-4bbb76e89ea0",
+   "userId": "03e4c738-6880-4289-87ef-218f533f520c",
+   "sport": "basket",
+   "court": "Lapangan 1",
+   "date": "2026-12-10",
+   "hour": 9,
+   "createdAt": "2026-12-06T16:09:24.848Z"
+  },
+  {
+   "id": "d47c445e-de72-4ee7-a509-4b81d2b240f7",
+   "userId": "4c20ae4b-15f9-4edb-aee4-dad690ed1b1c",
+   "sport": "basket",
+   "court": "Lapangan 1",
+   "date": "2026-12-07",
+   "hour": 12,
+   "createdAt": "2026-12-07T04:27:32.277Z"
+  },
+  {
+   "id": "30fdbc9e-1f54-4f32-872d-09d0d6fc18fa",
+   "userId": "fb2c011f-5c6d-40af-b7c5-89a567721498",
+   "sport": "basket",
+   "court": "Lapangan 1",
+   "date": "2026-12-10",
+   "hour": 8,
+   "createdAt": "2026-12-09T17:08:00.857Z"
+  },
+  {
+   "id": "ce2fa4cd-11c5-4894-9856-66069ffd72ea",
+   "userId": "894ce799-704f-41a3-9bd0-157d0935e4c9",
+   "sport": "basket",
+   "court": "Lapangan 1",
+   "date": "2026-12-10",
+   "hour": 7,
+   "createdAt": "2026-12-09T17:09:42.842Z"
+  },
+  {
+   "id": "672d146e-be3a-45f1-bca6-5941511ce54b",
+   "userId": "4ed983bd-8b1e-41af-bc18-480148b3d4d4",
+   "sport": "basket",
+   "court": "Lapangan 1",
+   "date": "2026-12-10",
+   "hour": 6,
+   "createdAt": "2026-12-09T17:24:14.940Z"
+  }
+ ],
+ "complaints": [
+  {
+   "id": "bbd40a2f-11fa-49d1-ab26-f0c285ffef50",
+   "userId": "03e4c738-6880-4289-87ef-218f533f520c",
+   "text": "wjbejbwbwbdnljwhfefej",
+   "at": "2026-12-06T16:09:46.629Z"
+  },
+  {
+   "id": "7704ba5c-dcd8-4b5e-adf2-69e03fe87980",
+   "userId": "91e6fac3-9aae-4eea-8152-8dc1f8e89896",
+   "text": "wdjvddwwfdwhd",
+   "at": "2026-12-06T16:40:03.757Z"
+  },
+  {
+   "id": "9dd65ff1-3d5f-4a98-ad14-50b3ce037449",
+   "userId": "1b963f92-50f4-4d8e-ab00-13093ed1eaa7",
+   "text": "jjsfguwen csbhcbkjsbsdk",
+   "at": "2026-12-19T00:26:52.338Z"
+  }
+ ],
+ "notifications": [
+  {
+   "id": "36b43b88-864d-4794-b1d9-b7bf046cbef5",
+   "userId": "60433870-b9ec-431d-9ed3-54b17cf33cde",
+   "title": "Selamat datang!",
+   "message": "Halo Dewi Salsabila Ramadhani, akunmu sudah aktif. Yuk cek lapangan yang tersedia dan pesan jadwal olahragamu.",
+   "type": "success",
+   "read": true,
+   "createdAt": "2026-12-09T17:00:54.158Z"
+  },
+  {
+   "id": "c135d369-6789-4a11-84d2-74c5e8d7ddf1",
+   "userId": "220aa843-7783-4c30-9b3b-728ef153dea4",
+   "title": "Selamat datang!",
+   "message": "Halo Dewi Salsabila Ramadhani, akunmu sudah aktif. Yuk cek lapangan yang tersedia dan pesan jadwal olahragamu.",
+   "type": "success",
+   "read": true,
+   "createdAt": "2026-12-09T17:01:44.433Z"
+  },
+  {
+   "id": "1baa9cb8-c600-495f-811a-c0a1c8d46333",
+   "userId": "220aa843-7783-4c30-9b3b-728ef153dea4",
+   "title": "Pesanan berhasil dibuat",
+   "message": "Bola Basket Lapangan 1, 2026-12-10, 15.00–16.00 sudah kamu amankan. Sampai jumpa di lapangan!",
+   "type": "success",
+   "read": true,
+   "createdAt": "2026-12-09T17:02:02.943Z"
+  },
+  {
+   "id": "c2d6934a-2c05-4c1f-b19a-b88c31ff3bd1",
+   "userId": "220aa843-7783-4c30-9b3b-728ef153dea4",
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan Bola Basket Lapangan 1, 2026-12-10, 15.00–16.00 berhasil dibatalkan. Slotnya kini bisa dipesan orang lain.",
+   "type": "info",
+   "read": true,
+   "createdAt": "2026-12-09T17:02:19.841Z"
+  },
+  {
+   "id": "0a591425-9f90-4834-a252-d50ff3932161",
+   "userId": "220aa843-7783-4c30-9b3b-728ef153dea4",
+   "title": "Pesanan berhasil dibuat",
+   "message": "Bola Basket Lapangan 1, 2026-12-10, 08.00–09.00 sudah kamu amankan. Sampai jumpa di lapangan!",
+   "type": "success",
+   "read": false,
+   "createdAt": "2026-12-09T17:03:28.954Z"
+  },
+  {
+   "id": "05741035-32c8-46ed-ab30-9c7390bbbeac",
+   "userId": "220aa843-7783-4c30-9b3b-728ef153dea4",
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan Bola Basket Lapangan 1, 2026-12-10, 08.00–09.00 berhasil dibatalkan. Slotnya kini bisa dipesan orang lain.",
+   "type": "info",
+   "read": false,
+   "createdAt": "2026-12-09T17:03:40.171Z"
+  },
+  {
+   "id": "909668af-259f-4ed5-ba33-7ef5db27d095",
+   "userId": "fb2c011f-5c6d-40af-b7c5-89a567721498",
+   "title": "Selamat datang!",
+   "message": "Halo jnsslja, akunmu sudah aktif. Yuk cek lapangan yang tersedia dan pesan jadwal olahragamu.",
+   "type": "success",
+   "read": false,
+   "createdAt": "2026-12-09T17:07:45.802Z"
+  },
+  {
+   "id": "9196aa5f-e88d-4438-ad24-f4639ab14847",
+   "userId": "fb2c011f-5c6d-40af-b7c5-89a567721498",
+   "title": "Pesanan berhasil dibuat",
+   "message": "Bola Basket Lapangan 1, 2026-12-10, 08.00–09.00 sudah kamu amankan. Sampai jumpa di lapangan!",
+   "type": "success",
+   "read": false,
+   "createdAt": "2026-12-09T17:08:00.857Z"
+  },
+  {
+   "id": "c5fdd5e2-40c1-43ba-ad14-a078e5f0f6ee",
+   "userId": "894ce799-704f-41a3-9bd0-157d0935e4c9",
+   "title": "Selamat datang!",
+   "message": "Halo Dewi Salsabila Ramadhani, akunmu sudah aktif. Yuk cek lapangan yang tersedia dan pesan jadwal olahragamu.",
+   "type": "success",
+   "read": true,
+   "createdAt": "2026-12-09T17:08:26.683Z"
+  },
+  {
+   "id": "108899c3-fc64-4f59-a5ca-8aa64889a987",
+   "userId": "894ce799-704f-41a3-9bd0-157d0935e4c9",
+   "title": "Pesanan berhasil dibuat",
+   "message": "Bola Basket Lapangan 1, 2026-12-10, 07.00–08.00 sudah kamu amankan. Sampai jumpa di lapangan!",
+   "type": "success",
+   "read": true,
+   "createdAt": "2026-12-09T17:09:00.279Z"
+  },
+  {
+   "id": "930b2aeb-2403-4c80-a77e-01c9168bfb17",
+   "userId": "894ce799-704f-41a3-9bd0-157d0935e4c9",
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan Bola Basket Lapangan 1, 2026-12-10, 07.00–08.00 berhasil dibatalkan. Slotnya kini bisa dipesan orang lain.",
+   "type": "info",
+   "read": true,
+   "createdAt": "2026-12-09T17:09:11.946Z"
+  },
+  {
+   "id": "c5b68329-9b8f-4c0a-a234-80b378f06dd3",
+   "userId": "894ce799-704f-41a3-9bd0-157d0935e4c9",
+   "title": "Pesanan berhasil dibuat",
+   "message": "Bola Basket Lapangan 1, 2026-12-10, 07.00–08.00 sudah kamu amankan. Sampai jumpa di lapangan!",
+   "type": "success",
+   "read": true,
+   "createdAt": "2026-12-09T17:09:42.842Z"
+  },
+  {
+   "id": "e3c10f21-6732-408a-90c7-2a63339ef901",
+   "userId": "4ed983bd-8b1e-41af-bc18-480148b3d4d4",
+   "title": "Selamat datang!",
+   "message": "Halo Eden El Khwarizm, akunmu sudah aktif. Yuk cek lapangan yang tersedia dan pesan jadwal olahragamu.",
+   "type": "success",
+   "read": false,
+   "createdAt": "2026-12-09T17:23:57.779Z"
+  },
+  {
+   "id": "4328aadc-6c53-4b2a-8a05-88a5547e5510",
+   "userId": "4ed983bd-8b1e-41af-bc18-480148b3d4d4",
+   "title": "Pesanan berhasil dibuat",
+   "message": "Bola Basket Lapangan 1, 2026-12-10, 06.00–07.00 sudah kamu amankan. Sampai jumpa di lapangan!",
+   "type": "success",
+   "read": false,
+   "createdAt": "2026-12-09T17:24:14.940Z"
+  },
+  {
+   "id": "b08b46c0-8ab4-4ca5-981f-017d8a6780c2",
+   "userId": "19bb45d0-6535-4965-ba56-ce93f0c1b380",
+   "title": "Selamat datang!",
+   "message": "Halo Eden El Khwarizm, akunmu sudah aktif. Yuk cek lapangan yang tersedia dan pesan jadwal olahragamu.",
+   "type": "success",
+   "read": true,
+   "createdAt": "2026-12-13T08:24:31.116Z"
+  },
+  {
+   "id": "2ca4971a-68e7-4fbc-929f-52fac25a45a9",
+   "userId": "19bb45d0-6535-4965-ba56-ce93f0c1b380",
+   "title": "Pesanan berhasil dibuat",
+   "message": "Bola Basket Lapangan 1, 2026-12-13, 16.00–17.00 sudah kamu amankan. Sampai jumpa di lapangan!",
+   "type": "success",
+   "read": true,
+   "createdAt": "2026-12-13T08:25:28.961Z"
+  },
+  {
+   "id": "7985b56e-8bf5-4f39-82ab-fb28a7f1ed23",
+   "userId": "19bb45d0-6535-4965-ba56-ce93f0c1b380",
+   "title": "Sebentar lagi main!",
+   "message": "34 menit lagi kamu punya jadwal Bola Basket Lapangan 1, 2026-12-13, 16.00–17.00. Siapkan perlengkapanmu dan datang tepat waktu ya!",
+   "type": "reminder",
+   "key": "remind:3fa3b6a7-6dde-46d8-a9b4-920b67a4b381",
+   "read": true,
+   "createdAt": "2026-12-13T08:25:31.958Z"
+  },
+  {
+   "id": "a5885cee-89d0-460e-acd8-6daa5071aba7",
+   "userId": "19bb45d0-6535-4965-ba56-ce93f0c1b380",
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan Bola Basket Lapangan 1, 2026-12-13, 16.00–17.00 berhasil dibatalkan. Slotnya kini bisa dipesan orang lain.",
+   "type": "info",
+   "read": true,
+   "createdAt": "2026-12-13T08:25:43.273Z"
+  },
+  {
+   "id": "826d4a12-0032-4ec9-b84f-84a0ea261917",
+   "userId": "1b963f92-50f4-4d8e-ab00-13093ed1eaa7",
+   "title": "Selamat datang!",
+   "message": "Halo Dewi Salsabila Ramadhani, akunmu sudah aktif. Yuk cek lapangan yang tersedia dan pesan jadwal olahragamu.",
+   "type": "success",
+   "read": true,
+   "createdAt": "2026-12-19T00:23:48.363Z"
+  },
+  {
+   "id": "388f2cb2-b53a-40d2-87e9-2f90a673bc04",
+   "userId": "1b963f92-50f4-4d8e-ab00-13093ed1eaa7",
+   "title": "Pesanan berhasil dibuat",
+   "message": "Bola Basket Lapangan 1, 2026-12-19, 09.00–10.00 sudah kamu amankan. Sampai jumpa di lapangan!",
+   "type": "success",
+   "read": true,
+   "createdAt": "2026-12-19T00:25:43.431Z"
+  },
+  {
+   "id": "69ba6ac6-d9ac-4eee-8961-39f6a28549e1",
+   "userId": "1b963f92-50f4-4d8e-ab00-13093ed1eaa7",
+   "title": "Pesanan dibatalkan",
+   "message": "Pesanan Bola Basket Lapangan 1, 2026-12-19, 09.00–10.00 berhasil dibatalkan. Slotnya kini bisa dipesan orang lain.",
+   "type": "info",
+   "read": false,
+   "createdAt": "2026-12-19T00:26:25.088Z"
+  },
+  {
+   "id": "fbd4ea1a-de4b-4840-8640-322dc189748b",
+   "userId": "1b963f92-50f4-4d8e-ab00-13093ed1eaa7",
+   "title": "Keluhan diterima",
+   "message": "Terima kasih atas masukanmu. Tim Call Center akan segera menghubungimu.",
+   "type": "info",
+   "read": false,
+   "createdAt": "2026-12-19T00:26:52.339Z"
+  }
+ ]
+}
